@@ -1,0 +1,3 @@
+* Support for well-structured, machine-readable formats is essential, including JSON (industry default), CSV, and log formats, given the diverse ingestion needs of enterprise environments.
+* Accept batch requests for efficient log and bulk data ingestion, supporting standardized schema fields per data type (e.g., consistent timestamp formats, labels).
+* For future extensibility, consider including support for XML (legacy integration), Protobuf (compact/fast for internal communication), and binary log payloads.
